@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:30:00.977Z",
+  "generatedAt": "2026-12-01T22:46:57.334Z",
   "timeZone": "Asia/Jerusalem",
   "regionFilter": {
     "south": "Ashdod",
@@ -17,9 +17,42 @@
     "minimumRecommendedAgeAtMost": 6,
     "unknownAge": "included"
   },
-  "showCount": 29,
-  "performanceCount": 94,
+  "showCount": 32,
+  "performanceCount": 98,
   "shows": [
+    {
+      "name": "Апчхи! — Театр Давай",
+      "kind": "show",
+      "location": [
+        "2027-01-16 in Тель-Авив-Яффо"
+      ],
+      "performances": [
+        {
+          "date": "2027-01-16",
+          "time": "11:00",
+          "startsAt": "2027-01-16T11:00+02:00",
+          "city": "Тель-Авив-Яффо",
+          "language": "und",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/215367",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/88068",
+          "originalTitle": "Апчхи! — Театр Давай",
+          "id": "kassa-detail-b8cec78aca0e4b8cf407",
+          "recommendedAge": "3-7"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "11:00",
+          "startsAt": "2027-01-16T11:00+02:00",
+          "city": "Тель-Авив-Яффо",
+          "language": "und",
+          "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/215367",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/88068",
+          "originalTitle": "Апчхи! — Театр Давай",
+          "id": "kassa-detail-e5519ea99431e9415ff2",
+          "recommendedAge": "3-7"
+        }
+      ]
+    },
     {
       "name": "В гостях у Мороза",
       "kind": "show",
@@ -111,6 +144,26 @@
           "sourceUrl": "https://www.labama.online/events/v-gostyakh-u-moroza-2",
           "originalTitle": "В гостях у Мороза",
           "id": "labama-c15b62a6-5a1d-4252-96f0-d1f03999a315"
+        }
+      ]
+    },
+    {
+      "name": "Дополнительный новогодний спектакль «Подарок Деда Мороза» в Тель-Авиве",
+      "kind": "show",
+      "location": [
+        "2026-12-26 in Tel Aviv-Yafo"
+      ],
+      "performances": [
+        {
+          "date": "2026-12-26",
+          "time": "13:00",
+          "startsAt": "2026-12-26T11:00:00.000Z",
+          "city": "Tel Aviv-Yafo",
+          "language": "und",
+          "ticketUrl": "https://www.blackowlhouse.com/afisha/dopolnitelnyy-novogodniy-spektakl-podarok-deda-moroza-v-tel-avive",
+          "sourceUrl": "https://www.blackowlhouse.com/main",
+          "originalTitle": "Дополнительный новогодний спектакль «Подарок Деда Мороза» в Тель-Авиве",
+          "id": "black-owl-house-f6c44c92-8fdf-4114-9ce5-f70647289805"
         }
       ]
     },
@@ -1137,27 +1190,6 @@
       ]
     },
     {
-      "name": "Спектакль-притча «Легенда севера» в Раанане",
-      "kind": "show",
-      "location": [
-        "2027-01-23 in Ra'anana"
-      ],
-      "performances": [
-        {
-          "date": "2027-01-23",
-          "time": "11:00",
-          "startsAt": "2027-01-23T09:00:00.000Z",
-          "city": "Ra'anana",
-          "language": "und",
-          "ticketUrl": "https://www.blackowlhouse.com/afisha/spektakl-pritcha-legenda-severa-v-raanane-2",
-          "sourceUrl": "https://www.blackowlhouse.com/main",
-          "originalTitle": "Спектакль-притча «Легенда севера» в Раанане",
-          "id": "black-owl-house-cf3eb4ac-8b45-4eb1-a383-e2edabe80d13",
-          "recommendedAge": "6-13"
-        }
-      ]
-    },
-    {
       "name": "Тридцать оранжевых вёдер",
       "kind": "show",
       "location": [
@@ -1243,6 +1275,48 @@
           "sourceUrl": "https://tickets.tuz.co.il/ru/festi-live-elka-02-jan-2027/eid/456/group/1",
           "originalTitle": "Фести LIVE: Подарки Деда Мороза.",
           "id": "tuz-tickets-442"
+        }
+      ]
+    },
+    {
+      "name": "Cпектакль «Петсон & Финдус» в Нетании",
+      "kind": "show",
+      "location": [
+        "2027-01-09 in Netanya"
+      ],
+      "performances": [
+        {
+          "date": "2027-01-09",
+          "time": "11:00",
+          "startsAt": "2027-01-09T09:00:00.000Z",
+          "city": "Netanya",
+          "language": "und",
+          "ticketUrl": "https://www.blackowlhouse.com/afisha/cpektakl-pet-son-findus-v-netanii",
+          "sourceUrl": "https://www.blackowlhouse.com/main",
+          "originalTitle": "Cпектакль «Петсон & Финдус» в Нетании",
+          "id": "black-owl-house-368c1cd6-0b94-41a6-a8d7-15e87abaded1",
+          "recommendedAge": "3-12"
+        }
+      ]
+    },
+    {
+      "name": "Cпектакль «Петсон & Финдус» в Раанане",
+      "kind": "show",
+      "location": [
+        "2027-01-08 in Ra'anana"
+      ],
+      "performances": [
+        {
+          "date": "2027-01-08",
+          "time": "17:00",
+          "startsAt": "2027-01-08T15:00:00.000Z",
+          "city": "Ra'anana",
+          "language": "und",
+          "ticketUrl": "https://www.blackowlhouse.com/afisha/cpektakl-pet-son-findus-v-raanane",
+          "sourceUrl": "https://www.blackowlhouse.com/main",
+          "originalTitle": "Cпектакль «Петсон & Финдус» в Раанане",
+          "id": "black-owl-house-5fccabdb-a3df-476e-991b-3cbafe12bb3b",
+          "recommendedAge": "3-12"
         }
       ]
     },
@@ -1437,7 +1511,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 2
+        "linkCount": 1
       },
       {
         "url": "https://kinorai.co.il/films/",
@@ -1462,7 +1536,7 @@
         "status": "parsed",
         "parserId": "black-owl-house",
         "fromCache": false,
-        "eventCount": 11,
+        "eventCount": 13,
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
@@ -1533,8 +1607,15 @@
       },
       {
         "url": "https://haifa-seasons.com/detskie-predstavleniya.html",
-        "status": "failed",
-        "error": "No parser recognizes this HTML layout"
+        "status": "parsed",
+        "parserId": "haifa-seasons",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 6,
+        "warnings": [
+          "Children's listing lacks full occurrence dates/cities; yearless dates and sidebar recommendations are not events."
+        ]
       },
       {
         "url": "https://afishka.co.il/",
@@ -1567,7 +1648,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 133,
+        "linkCount": 129,
         "warnings": [
           "Tour cards require production details to associate occurrences with cities."
         ]
@@ -1591,7 +1672,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 1,
+        "linkCount": 13,
         "warnings": [
           "Schedule rows name venues, not cities. Russian subtitles do not establish Russian dialogue; repertoire details are returned, not checkout links."
         ]
@@ -1668,8 +1749,15 @@
       },
       {
         "url": "https://rusevents.com/israel/haifa/events/",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "parsed",
+        "parserId": "rusevents",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 3,
+        "warnings": [
+          "This source is a category hub, not a calendar. Only relevant Haifa categories are queued."
+        ]
       },
       {
         "url": "https://ru.israelshow.co.il/theater-zero.asp",
@@ -1725,19 +1813,10 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 7
+        "linkCount": 8
       },
       {
         "url": "https://kids-cinema.org.il/events/%d7%a9%d7%95%d7%a2%d7%9c-%d7%95%d7%90%d7%a8%d7%a0%d7%91%d7%aa-%d7%9e%d7%a6%d7%99%d7%9c%d7%99%d7%9d-%d7%90%d7%aa-%d7%94%d7%99%d7%a2%d7%a8-%d7%91%d7%93%d7%99%d7%91%d7%95%d7%91-%d7%9c%d7%a2%d7%91%d7%a8/",
-        "status": "parsed",
-        "parserId": "kids-cinema",
-        "fromCache": false,
-        "eventCount": 0,
-        "excludedLanguageCount": 0,
-        "linkCount": 0
-      },
-      {
-        "url": "https://kids-cinema.org.il/events/%d7%a1%d7%95%d7%93%d7%95%d7%aa-%d7%a4%d7%90%d7%a8%d7%a7-%d7%94%d7%93%d7%99%d7%a0%d7%95%d7%96%d7%90%d7%95%d7%a8%d7%99%d7%9d-%d7%91%d7%93%d7%99%d7%91%d7%95%d7%91-%d7%9c%d7%a2%d7%91%d7%a8%d7%99%d7%aa/",
         "status": "parsed",
         "parserId": "kids-cinema",
         "fromCache": false,
@@ -1766,7 +1845,7 @@
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
-          "Excluded 5 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+          "Excluded 3 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
         ]
       },
       {
@@ -1797,7 +1876,7 @@
         "linkCount": 0
       },
       {
-        "url": "https://israelshowru.kassa.co.il/announce/87948",
+        "url": "https://israelshowru.kassa.co.il/announce/88069",
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
@@ -1809,16 +1888,13 @@
         ]
       },
       {
-        "url": "https://israelshowru.kassa.co.il/announce/87943",
+        "url": "https://israelshowru.kassa.co.il/announce/88068",
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
-        "eventCount": 0,
+        "eventCount": 1,
         "excludedLanguageCount": 0,
-        "linkCount": 0,
-        "warnings": [
-          "No complete eligible Kassa performances found; listing dates are not used as a fallback."
-        ]
+        "linkCount": 0
       },
       {
         "url": "https://ru.kupatbravo.co.il/list/section:41/?p=2",
@@ -1829,7 +1905,7 @@
         "excludedLanguageCount": 0,
         "linkCount": 4,
         "warnings": [
-          "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+          "Deferred 1 untimed Kassa listings to their detail schedules before applying the 19:00 cutoff."
         ]
       },
       {
@@ -1839,21 +1915,10 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 5,
+        "linkCount": 7,
         "warnings": [
-          "Deferred 1 untimed Kassa listings to their detail schedules before applying the 19:00 cutoff."
-        ]
-      },
-      {
-        "url": "https://ru.kupatbravo.co.il/announce/87000",
-        "status": "parsed",
-        "parserId": "kassa-detail",
-        "fromCache": false,
-        "eventCount": 7,
-        "excludedLanguageCount": 0,
-        "linkCount": 0,
-        "warnings": [
-          "Excluded 5 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+          "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities.",
+          "Deferred 2 untimed Kassa listings to their detail schedules before applying the 19:00 cutoff."
         ]
       },
       {
@@ -1865,7 +1930,19 @@
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
-          "Excluded 2 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+          "Excluded 3 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+        ]
+      },
+      {
+        "url": "https://ru.kupatbravo.co.il/announce/87000",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 7,
+        "excludedLanguageCount": 0,
+        "linkCount": 0,
+        "warnings": [
+          "Excluded 3 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
         ]
       },
       {
@@ -1898,7 +1975,7 @@
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
-          "Excluded 3 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+          "Excluded 2 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
         ]
       },
       {
@@ -1959,18 +2036,6 @@
         "linkCount": 0
       },
       {
-        "url": "https://www.ticketsme.co.il/he/vivaldi-the-four-seasons-09-jan-2027/eid/66",
-        "status": "parsed",
-        "parserId": "tickets-me-detail",
-        "fromCache": false,
-        "eventCount": 0,
-        "excludedLanguageCount": 0,
-        "linkCount": 0,
-        "warnings": [
-          "Excluded 1 classical-music or orchestra events by title."
-        ]
-      },
-      {
         "url": "https://www.ticketsme.co.il/he/live-05-feb-2027/eid/86",
         "status": "parsed",
         "parserId": "tickets-me-detail",
@@ -2013,7 +2078,7 @@
         "linkCount": 0,
         "warnings": [
           "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities.",
-          "Excluded 4 events starting after 19:00 in Asia/Jerusalem."
+          "Excluded 3 events starting after 19:00 in Asia/Jerusalem."
         ]
       },
       {
@@ -2116,6 +2181,36 @@
         ]
       },
       {
+        "url": "https://ru.kupatbravo.co.il/announce/87717",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 1,
+        "excludedLanguageCount": 0,
+        "linkCount": 0
+      },
+      {
+        "url": "https://ru.kupatbravo.co.il/announce/88068",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 1,
+        "excludedLanguageCount": 0,
+        "linkCount": 0
+      },
+      {
+        "url": "https://ru.kupatbravo.co.il/announce/88069",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 0,
+        "warnings": [
+          "No complete eligible Kassa performances found; listing dates are not used as a fallback."
+        ]
+      },
+      {
         "url": "https://ru.kupatbravo.co.il/announce/harpatka-lashana-hachadasha",
         "status": "parsed",
         "parserId": "kassa-detail",
@@ -2135,28 +2230,14 @@
         "eventCount": 6,
         "excludedLanguageCount": 0,
         "linkCount": 0
-      },
-      {
-        "url": "https://ru.kupatbravo.co.il/announce/87717",
-        "status": "parsed",
-        "parserId": "kassa-detail",
-        "fromCache": false,
-        "eventCount": 1,
-        "excludedLanguageCount": 0,
-        "linkCount": 0
       }
     ],
-    "unsupportedPageCount": 281,
+    "unsupportedPageCount": 299,
     "failedPages": [
       {
         "url": "https://kinorai.co.il/films/",
         "status": "failed",
         "error": "HTTP 403; no retry or additional redirect attempted"
-      },
-      {
-        "url": "https://haifa-seasons.com/detskie-predstavleniya.html",
-        "status": "failed",
-        "error": "No parser recognizes this HTML layout"
       },
       {
         "url": "https://afishamira.com/city/israel/",
@@ -2167,11 +2248,6 @@
         "url": "https://www.haifa.events/ru/",
         "status": "failed",
         "error": "HTTP 403; no retry or additional redirect attempted"
-      },
-      {
-        "url": "https://rusevents.com/israel/haifa/events/",
-        "status": "failed",
-        "error": "fetch failed"
       },
       {
         "url": "https://israelshowru.kassa.co.il/announce/78234",
