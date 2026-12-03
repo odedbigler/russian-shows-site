@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:46:57.334Z",
+  "generatedAt": "2026-12-03T03:57:00.242Z",
   "timeZone": "Asia/Jerusalem",
   "regionFilter": {
     "south": "Ashdod",
@@ -18,7 +18,7 @@
     "unknownAge": "included"
   },
   "showCount": 32,
-  "performanceCount": 98,
+  "performanceCount": 96,
   "shows": [
     {
       "name": "Апчхи! — Театр Давай",
@@ -171,7 +171,6 @@
       "name": "Легендарный Московский Цирк Никулина — Грандиозное цирковое шоу на льду — Щелкунчик",
       "kind": "show",
       "location": [
-        "2026-12-02 in Герцлия",
         "2026-12-05 in Нетания",
         "2026-12-07 in Модиин",
         "2026-12-09 in Нес-Циона",
@@ -180,30 +179,6 @@
         "2026-12-15 in Тель-Авив-Яффо"
       ],
       "performances": [
-        {
-          "date": "2026-12-02",
-          "time": "17:30",
-          "startsAt": "2026-12-02T17:30+02:00",
-          "city": "Герцлия",
-          "language": "und",
-          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/211316",
-          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87000",
-          "originalTitle": "Легендарный Московский Цирк Никулина — Грандиозное цирковое шоу на льду — Щелкунчик",
-          "id": "kassa-detail-6908134f5ba013cecf3f",
-          "recommendedAge": "2+"
-        },
-        {
-          "date": "2026-12-02",
-          "time": "17:30",
-          "startsAt": "2026-12-02T17:30+02:00",
-          "city": "Герцлия",
-          "language": "und",
-          "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/211316",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/87000",
-          "originalTitle": "Легендарный Московский Цирк Никулина — Грандиозное цирковое шоу на льду — Щелкунчик",
-          "id": "kassa-detail-67c80abfe1561c7d4e78",
-          "recommendedAge": "2+"
-        },
         {
           "date": "2026-12-05",
           "time": "18:15",
@@ -1563,7 +1538,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 6,
+        "linkCount": 5,
         "warnings": [
           "Tilda production cards require detail pages for reliable dates and cities."
         ]
@@ -1599,10 +1574,10 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 3,
+        "linkCount": 15,
         "warnings": [
           "Published local times use Asia/Jerusalem. Missing times remain date-only; unrecognized venue cities remain detail links.",
-          "Excluded 3 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+          "Excluded 12 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
         ]
       },
       {
@@ -1636,7 +1611,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 44,
+        "linkCount": 45,
         "warnings": [
           "Listing cards omit cities and can show date ranges; same-site legacy HTTP detail links are upgraded to HTTPS."
         ]
@@ -1749,15 +1724,8 @@
       },
       {
         "url": "https://rusevents.com/israel/haifa/events/",
-        "status": "parsed",
-        "parserId": "rusevents",
-        "fromCache": false,
-        "eventCount": 0,
-        "excludedLanguageCount": 0,
-        "linkCount": 3,
-        "warnings": [
-          "This source is a category hub, not a calendar. Only relevant Haifa categories are queued."
-        ]
+        "status": "failed",
+        "error": "fetch failed"
       },
       {
         "url": "https://ru.israelshow.co.il/theater-zero.asp",
@@ -1841,7 +1809,7 @@
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
-        "eventCount": 7,
+        "eventCount": 6,
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
@@ -1938,7 +1906,7 @@
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
-        "eventCount": 7,
+        "eventCount": 6,
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
@@ -2232,7 +2200,7 @@
         "linkCount": 0
       }
     ],
-    "unsupportedPageCount": 299,
+    "unsupportedPageCount": 308,
     "failedPages": [
       {
         "url": "https://kinorai.co.il/films/",
@@ -2248,6 +2216,11 @@
         "url": "https://www.haifa.events/ru/",
         "status": "failed",
         "error": "HTTP 403; no retry or additional redirect attempted"
+      },
+      {
+        "url": "https://rusevents.com/israel/haifa/events/",
+        "status": "failed",
+        "error": "fetch failed"
       },
       {
         "url": "https://israelshowru.kassa.co.il/announce/78234",
