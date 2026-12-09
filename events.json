@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:36:44.879Z",
+  "generatedAt": "2026-12-09T18:00:13.529Z",
   "timeZone": "Asia/Jerusalem",
   "regionFilter": {
     "south": "Ashdod",
@@ -17,8 +17,8 @@
     "minimumRecommendedAgeAtMost": 6,
     "unknownAge": "included"
   },
-  "showCount": 33,
-  "performanceCount": 96,
+  "showCount": 34,
+  "performanceCount": 95,
   "shows": [
     {
       "name": "Апчхи! — Театр Давай",
@@ -171,37 +171,12 @@
       "name": "Легендарный Московский Цирк Никулина — Грандиозное цирковое шоу на льду — Щелкунчик",
       "kind": "show",
       "location": [
-        "2026-12-07 in Модиин",
         "2026-12-09 in Нес-Циона",
         "2026-12-10 in Ашдод",
         "2026-12-14 in Петах-Тиква",
         "2026-12-15 in Тель-Авив-Яффо"
       ],
       "performances": [
-        {
-          "date": "2026-12-07",
-          "time": "17:30",
-          "startsAt": "2026-12-07T17:30+02:00",
-          "city": "Модиин",
-          "language": "und",
-          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/211321",
-          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87000",
-          "originalTitle": "Легендарный Московский Цирк Никулина — Грандиозное цирковое шоу на льду — Щелкунчик",
-          "id": "kassa-detail-cb432393e168000317fb",
-          "recommendedAge": "2+"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "17:30",
-          "startsAt": "2026-12-07T17:30+02:00",
-          "city": "Модиин",
-          "language": "und",
-          "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/211321",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/87000",
-          "originalTitle": "Легендарный Московский Цирк Никулина — Грандиозное цирковое шоу на льду — Щелкунчик",
-          "id": "kassa-detail-af707e9a14ebe3c67a53",
-          "recommendedAge": "2+"
-        },
         {
           "date": "2026-12-09",
           "time": "17:30",
@@ -1304,62 +1279,62 @@
       ]
     },
     {
-      "name": "איך אורזים פילים ?",
+      "name": "אורחת פורחת",
       "kind": "show",
       "location": [
-        "2026-12-08 in Tel Aviv"
+        "2026-12-10 in Tel Aviv"
       ],
       "performances": [
         {
-          "date": "2026-12-08",
-          "time": "10:30",
-          "startsAt": "2026-12-08T08:30:00Z",
+          "date": "2026-12-10",
+          "time": "10:00",
+          "startsAt": "2026-12-10T08:00:00Z",
           "city": "Tel Aviv",
           "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1994/%D7%90%D7%99%D7%9A_%D7%90%D7%95%D7%A8%D7%96%D7%99%D7%9D_%D7%A4%D7%99%D7%9C%D7%99%D7%9D_%7Cfq%7C",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1436/%D7%90%D7%95%D7%A8%D7%97%D7%AA_%D7%A4%D7%95%D7%A8%D7%97%D7%AA",
           "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "איך אורזים פילים ?",
-          "id": "orna-porat-b54026b0aa63e56ffd61"
+          "originalTitle": "אורחת פורחת",
+          "id": "orna-porat-a8926a69f994d57a649b"
         }
       ]
     },
     {
-      "name": "אליסה בארץ הפלאות",
+      "name": "בנעליו",
       "kind": "show",
       "location": [
-        "2026-12-08 in Tel Aviv"
+        "2026-12-09 in Tel Aviv"
       ],
       "performances": [
         {
-          "date": "2026-12-08",
-          "time": "10:00",
-          "startsAt": "2026-12-08T08:00:00Z",
+          "date": "2026-12-09",
+          "time": "11:00",
+          "startsAt": "2026-12-09T09:00:00Z",
           "city": "Tel Aviv",
           "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1926/%D7%90%D7%9C%D7%99%D7%A1%D7%94_%D7%91%D7%90%D7%A8%D7%A5_%D7%94%D7%A4%D7%9C%D7%90%D7%95%D7%AA",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1317/%D7%91%D7%A0%D7%A2%D7%9C%D7%99%D7%95",
           "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "אליסה בארץ הפלאות",
-          "id": "orna-porat-61fd83e94b181fc8f0a5"
+          "originalTitle": "בנעליו",
+          "id": "orna-porat-fca040cba78bf31677f9"
         }
       ]
     },
     {
-      "name": "הדייג ודג הזהב",
+      "name": "ואני שר",
       "kind": "show",
       "location": [
-        "2026-12-08 in Tel Aviv"
+        "2026-12-09 in Tel Aviv"
       ],
       "performances": [
         {
-          "date": "2026-12-08",
-          "time": "10:00",
-          "startsAt": "2026-12-08T08:00:00Z",
+          "date": "2026-12-09",
+          "time": "11:00",
+          "startsAt": "2026-12-09T09:00:00Z",
           "city": "Tel Aviv",
           "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1679/%D7%94%D7%93%D7%99%D7%99%D7%92_%D7%95%D7%93%D7%92_%D7%94%D7%96%D7%94%D7%91",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1948/%D7%95%D7%90%D7%A0%D7%99_%D7%A9%D7%A8",
           "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "הדייג ודג הזהב",
-          "id": "orna-porat-8d232ae954e91f5d1b2a"
+          "originalTitle": "ואני שר",
+          "id": "orna-porat-32eede3bad8e167edd85"
         }
       ]
     },
@@ -1404,6 +1379,26 @@
       ]
     },
     {
+      "name": "פיטר פן",
+      "kind": "show",
+      "location": [
+        "2026-12-09 in Tel Aviv"
+      ],
+      "performances": [
+        {
+          "date": "2026-12-09",
+          "time": "13:00",
+          "startsAt": "2026-12-09T11:00:00Z",
+          "city": "Tel Aviv",
+          "language": "und",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1378/%D7%A4%D7%99%D7%98%D7%A8_%D7%A4%D7%9F",
+          "sourceUrl": "https://www.porat-theater.co.il/",
+          "originalTitle": "פיטר פן",
+          "id": "orna-porat-ce6154f4bd57ffcbc540"
+        }
+      ]
+    },
+    {
       "name": "פסטי LIVE קידס: צלילי הקסם",
       "kind": "show",
       "location": [
@@ -1424,22 +1419,22 @@
       ]
     },
     {
-      "name": "רוני ותום",
+      "name": "שוליית הקוסם",
       "kind": "show",
       "location": [
-        "2026-12-08 in Tel Aviv"
+        "2026-12-09 in Tel Aviv"
       ],
       "performances": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "time": "10:30",
-          "startsAt": "2026-12-08T08:30:00Z",
+          "startsAt": "2026-12-09T08:30:00Z",
           "city": "Tel Aviv",
           "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1847/%D7%A8%D7%95%D7%A0%D7%99_%D7%95%D7%AA%D7%95%D7%9D",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1315/%D7%A9%D7%95%D7%9C%D7%99%D7%99%D7%AA_%D7%94%D7%A7%D7%95%D7%A1%D7%9D",
           "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "רוני ותום",
-          "id": "orna-porat-4027dbd54a5f707c2a8d"
+          "originalTitle": "שוליית הקוסם",
+          "id": "orna-porat-928dd7ce9c6b6e3bd14e"
         }
       ]
     },
@@ -1607,7 +1602,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 49,
+        "linkCount": 51,
         "warnings": [
           "Homepage cards can represent tours; detail pages are needed to pair dates with cities."
         ]
@@ -1619,22 +1614,15 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 48,
+        "linkCount": 47,
         "warnings": [
           "Listing cards omit cities and can show date ranges; same-site legacy HTTP detail links are upgraded to HTTPS."
         ]
       },
       {
         "url": "https://anshlag.co.il/",
-        "status": "parsed",
-        "parserId": "anshlag",
-        "fromCache": false,
-        "eventCount": 0,
-        "excludedLanguageCount": 0,
-        "linkCount": 129,
-        "warnings": [
-          "Tour cards require production details to associate occurrences with cities."
-        ]
+        "status": "failed",
+        "error": "Response is not an HTML document"
       },
       {
         "url": "https://www.malenky.co.il/",
@@ -1655,7 +1643,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 11,
+        "linkCount": 10,
         "warnings": [
           "Schedule rows name venues, not cities. Russian subtitles do not establish Russian dialogue; repertoire details are returned, not checkout links."
         ]
@@ -1684,7 +1672,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 11,
+        "linkCount": 12,
         "warnings": [
           "Cards provide a venue name but no city; detail pages are needed. Hebrew interface text is not a performance-language label."
         ]
@@ -1706,7 +1694,7 @@
         "status": "parsed",
         "parserId": "orna-porat",
         "fromCache": false,
-        "eventCount": 7,
+        "eventCount": 8,
         "excludedLanguageCount": 0,
         "linkCount": 8,
         "warnings": [
@@ -1732,8 +1720,15 @@
       },
       {
         "url": "https://rusevents.com/israel/haifa/events/",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "parsed",
+        "parserId": "rusevents",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 3,
+        "warnings": [
+          "This source is a category hub, not a calendar. Only relevant Haifa categories are queued."
+        ]
       },
       {
         "url": "https://ru.israelshow.co.il/theater-zero.asp",
@@ -1749,15 +1744,8 @@
       },
       {
         "url": "https://anshlag.co.il/performer/theater-maagal/",
-        "status": "parsed",
-        "parserId": "maagal",
-        "fromCache": false,
-        "eventCount": 0,
-        "excludedLanguageCount": 0,
-        "linkCount": 0,
-        "warnings": [
-          "Performer profile: past-event archive is excluded; only current production links are returned when present."
-        ]
+        "status": "failed",
+        "error": "Response is not an HTML document"
       },
       {
         "url": "https://anshlag.co.il/performer/theatr-eto/",
@@ -1808,7 +1796,7 @@
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
-        "eventCount": 5,
+        "eventCount": 4,
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
@@ -1840,7 +1828,10 @@
         "fromCache": false,
         "eventCount": 6,
         "excludedLanguageCount": 0,
-        "linkCount": 0
+        "linkCount": 0,
+        "warnings": [
+          "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+        ]
       },
       {
         "url": "https://israelshowru.kassa.co.il/announce/88069",
@@ -1905,7 +1896,7 @@
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
-        "eventCount": 5,
+        "eventCount": 4,
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
@@ -1940,7 +1931,10 @@
         "fromCache": false,
         "eventCount": 6,
         "excludedLanguageCount": 0,
-        "linkCount": 0
+        "linkCount": 0,
+        "warnings": [
+          "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+        ]
       },
       {
         "url": "https://ru.kupatbravo.co.il/announce/%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F-%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%A2%D0%B5%D0%B0%D1%82%D1%80-%D0%94%D0%B0%D0%B2%D0%B0%D0%B9",
@@ -2157,7 +2151,7 @@
         ]
       },
       {
-        "url": "https://ru.kupatbravo.co.il/announce/88068",
+        "url": "https://ru.kupatbravo.co.il/announce/87717",
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
@@ -2166,7 +2160,7 @@
         "linkCount": 0
       },
       {
-        "url": "https://ru.kupatbravo.co.il/announce/87717",
+        "url": "https://ru.kupatbravo.co.il/announce/88068",
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
@@ -2187,12 +2181,17 @@
         ]
       }
     ],
-    "unsupportedPageCount": 306,
+    "unsupportedPageCount": 181,
     "failedPages": [
       {
         "url": "https://kinorai.co.il/films/",
         "status": "failed",
         "error": "HTTP 403; no retry or additional redirect attempted"
+      },
+      {
+        "url": "https://anshlag.co.il/",
+        "status": "failed",
+        "error": "Response is not an HTML document"
       },
       {
         "url": "https://afishamira.com/city/israel/",
@@ -2205,9 +2204,9 @@
         "error": "HTTP 403; no retry or additional redirect attempted"
       },
       {
-        "url": "https://rusevents.com/israel/haifa/events/",
+        "url": "https://anshlag.co.il/performer/theater-maagal/",
         "status": "failed",
-        "error": "fetch failed"
+        "error": "Response is not an HTML document"
       },
       {
         "url": "https://israelshowru.kassa.co.il/announce/78234",
