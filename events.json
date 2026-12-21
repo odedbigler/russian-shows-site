@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:08:37.991Z",
+  "generatedAt": "2026-12-21T11:57:16.904Z",
   "timeZone": "Asia/Jerusalem",
   "regionFilter": {
     "south": "Ashdod",
@@ -17,8 +17,8 @@
     "minimumRecommendedAgeAtMost": 6,
     "unknownAge": "included"
   },
-  "showCount": 27,
-  "performanceCount": 49,
+  "showCount": 25,
+  "performanceCount": 51,
   "shows": [
     {
       "name": "Апчхи! — Театр Давай",
@@ -27,6 +27,18 @@
         "2027-01-16 in Тель-Авив-Яффо"
       ],
       "performances": [
+        {
+          "date": "2027-01-16",
+          "time": "11:00",
+          "startsAt": "2027-01-16T11:00+02:00",
+          "city": "Тель-Авив-Яффо",
+          "language": "und",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/215367",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/88068",
+          "originalTitle": "Апчхи! — Театр Давай",
+          "id": "kassa-detail-b8cec78aca0e4b8cf407",
+          "recommendedAge": "3-7"
+        },
         {
           "date": "2027-01-16",
           "time": "11:00",
@@ -58,6 +70,18 @@
           "startsAt": "2026-12-24T18:00+02:00",
           "city": "Ашдод",
           "language": "ru",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/213605",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87607",
+          "originalTitle": "В гостях у Мороза",
+          "id": "kassa-detail-bb934a1fd217a5913f48",
+          "recommendedAge": "5-12"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "18:00",
+          "startsAt": "2026-12-24T18:00+02:00",
+          "city": "Ашдод",
+          "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/213605",
           "sourceUrl": "https://ru.kupatbravo.co.il/announce/87607",
           "originalTitle": "В гостях у Мороза",
@@ -74,6 +98,18 @@
           "sourceUrl": "https://www.labama.online/events/v-gostyakh-u-moroza",
           "originalTitle": "В гостях у Мороза",
           "id": "labama-2eafec75-eb01-44b2-b961-2bdb55a563d9"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "18:00",
+          "startsAt": "2026-12-27T18:00+02:00",
+          "city": "Ришон ле-Цион",
+          "language": "ru",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/213606",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87607",
+          "originalTitle": "В гостях у Мороза",
+          "id": "kassa-detail-761f8ee98a97e913f23e",
+          "recommendedAge": "5-12"
         },
         {
           "date": "2026-12-27",
@@ -135,47 +171,9 @@
       "name": "Новогоднее Неоновое Шоу и Снежный Дракон — Три захватывающих шоу в одном",
       "kind": "show",
       "location": [
-        "2026-12-19 in Ришон ле-Цион",
-        "2026-12-20 in Нетания",
         "2026-12-23 in Петах-Тиква"
       ],
       "performances": [
-        {
-          "date": "2026-12-19",
-          "time": "11:00",
-          "startsAt": "2026-12-19T11:00+02:00",
-          "city": "Ришон ле-Цион",
-          "language": "und",
-          "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/214741",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/neondragonshow",
-          "originalTitle": "Новогоднее Неоновое Шоу и Снежный Дракон — Три захватывающих шоу в одном",
-          "id": "kassa-detail-191f6fc2db1a2c3dfd5f",
-          "recommendedAge": "2+"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "13:30",
-          "startsAt": "2026-12-19T13:30+02:00",
-          "city": "Ришон ле-Цион",
-          "language": "und",
-          "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/215517",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/neondragonshow",
-          "originalTitle": "Новогоднее Неоновое Шоу и Снежный Дракон — Три захватывающих шоу в одном",
-          "id": "kassa-detail-5b70ef1a2bd7b9daeb47",
-          "recommendedAge": "2+"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "18:00",
-          "startsAt": "2026-12-20T18:00+02:00",
-          "city": "Нетания",
-          "language": "und",
-          "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/214744",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/neondragonshow",
-          "originalTitle": "Новогоднее Неоновое Шоу и Снежный Дракон — Три захватывающих шоу в одном",
-          "id": "kassa-detail-c97710d9a3724aa75c29",
-          "recommendedAge": "2+"
-        },
         {
           "date": "2026-12-23",
           "time": "18:00",
@@ -209,7 +207,7 @@
           "city": "Нетания",
           "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/209981",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/86706",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
           "originalTitle": "Новогодние приключения Бабы Яги — Театр Zero",
           "id": "kassa-detail-b0be158fa6aed2b88624",
           "recommendedAge": "3+"
@@ -221,7 +219,7 @@
           "city": "Ришон ле-Цион",
           "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/209982",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/86706",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
           "originalTitle": "Новогодние приключения Бабы Яги — Театр Zero",
           "id": "kassa-detail-ab97746d51afc0ce3304",
           "recommendedAge": "3+"
@@ -233,7 +231,7 @@
           "city": "Реховот",
           "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/209983",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/86706",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
           "originalTitle": "Новогодние приключения Бабы Яги — Театр Zero",
           "id": "kassa-detail-bc3625644ec7e737cc3e",
           "recommendedAge": "3+"
@@ -245,7 +243,7 @@
           "city": "Петах-Тиква",
           "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/209986",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/86706",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
           "originalTitle": "Новогодние приключения Бабы Яги — Театр Zero",
           "id": "kassa-detail-e96cde865f0b188de032",
           "recommendedAge": "3+"
@@ -257,7 +255,7 @@
           "city": "Ашдод",
           "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/209987",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/86706",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
           "originalTitle": "Новогодние приключения Бабы Яги — Театр Zero",
           "id": "kassa-detail-aa04c5ff94a66789b300",
           "recommendedAge": "3+"
@@ -269,7 +267,7 @@
           "city": "Кирьят-Оно",
           "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/212223",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/86706",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
           "originalTitle": "Новогодние приключения Бабы Яги — Театр Zero",
           "id": "kassa-detail-990b5e0b49e5b4d8431a",
           "recommendedAge": "3+"
@@ -281,30 +279,10 @@
           "city": "Кирьят-Оно",
           "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/214882",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/86706",
+          "sourceUrl": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
           "originalTitle": "Новогодние приключения Бабы Яги — Театр Zero",
           "id": "kassa-detail-3984803fce1cc911746f",
           "recommendedAge": "3+"
-        }
-      ]
-    },
-    {
-      "name": "Новогодний бэби-спектакль «сНежности» в Ашдоде",
-      "kind": "show",
-      "location": [
-        "2026-12-19 in Ashdod"
-      ],
-      "performances": [
-        {
-          "date": "2026-12-19",
-          "time": "10:00",
-          "startsAt": "2026-12-19T08:00:00.000Z",
-          "city": "Ashdod",
-          "language": "ru",
-          "ticketUrl": "https://www.blackowlhouse.com/afisha/novogodniy-b-ebi-spektakl-snezhnosti-v-ashdode-3",
-          "sourceUrl": "https://www.blackowlhouse.com/main",
-          "originalTitle": "Новогодний бэби-спектакль «сНежности» в Ашдоде",
-          "id": "black-owl-house-5bbaa131-2246-4162-8b8c-885865421bcc"
         }
       ]
     },
@@ -345,26 +323,6 @@
           "sourceUrl": "https://www.blackowlhouse.com/main",
           "originalTitle": "Новогодний бэби-спектакль «сНежности» в Ришон-ле-Ционе",
           "id": "black-owl-house-5ff1a762-d396-4734-9e5d-e8487f7533e8"
-        }
-      ]
-    },
-    {
-      "name": "Новогодний спектакль «Подарок Деда Мороза» в Ашдоде",
-      "kind": "show",
-      "location": [
-        "2026-12-19 in Ashdod"
-      ],
-      "performances": [
-        {
-          "date": "2026-12-19",
-          "time": "17:00",
-          "startsAt": "2026-12-19T15:00:00.000Z",
-          "city": "Ashdod",
-          "language": "und",
-          "ticketUrl": "https://www.blackowlhouse.com/afisha/novogodniy-spektakl-podarok-deda-moroza-v-ashdode-2",
-          "sourceUrl": "https://www.blackowlhouse.com/main",
-          "originalTitle": "Новогодний спектакль «Подарок Деда Мороза» в Ашдоде",
-          "id": "black-owl-house-e019f48e-1a88-4d1c-b3f7-646521930540"
         }
       ]
     },
@@ -484,7 +442,6 @@
       "name": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
       "kind": "show",
       "location": [
-        "2026-12-19 in Ашдод",
         "2026-12-24 in Ришон ле-Цион",
         "2026-12-25 in Петах-Тиква",
         "2026-12-26 in Тель-Авив-Яффо",
@@ -492,15 +449,15 @@
       ],
       "performances": [
         {
-          "date": "2026-12-19",
-          "time": "17:00",
-          "startsAt": "2026-12-19T17:00+02:00",
-          "city": "Ашдод",
+          "date": "2026-12-24",
+          "time": "18:00",
+          "startsAt": "2026-12-24T18:00+02:00",
+          "city": "Ришон ле-Цион",
           "language": "ru",
-          "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/214961",
-          "sourceUrl": "https://ru.kupatbravo.co.il/announce/87928",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/214899",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87928",
           "originalTitle": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
-          "id": "kassa-detail-ed1d96d1ab41ea49df57",
+          "id": "kassa-detail-18d93d180600d2a99d42",
           "recommendedAge": "3-12"
         },
         {
@@ -521,10 +478,34 @@
           "startsAt": "2026-12-25T14:00+02:00",
           "city": "Петах-Тиква",
           "language": "ru",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/214900",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87928",
+          "originalTitle": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
+          "id": "kassa-detail-c6ed9aedbb855f5cd8e2",
+          "recommendedAge": "3-12"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "14:00",
+          "startsAt": "2026-12-25T14:00+02:00",
+          "city": "Петах-Тиква",
+          "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/214900",
           "sourceUrl": "https://ru.kupatbravo.co.il/announce/87928",
           "originalTitle": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
           "id": "kassa-detail-56cb3f95e161a793280e",
+          "recommendedAge": "3-12"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "11:00",
+          "startsAt": "2026-12-26T11:00+02:00",
+          "city": "Тель-Авив-Яффо",
+          "language": "ru",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/214901",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87928",
+          "originalTitle": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
+          "id": "kassa-detail-5249392c215806528f23",
           "recommendedAge": "3-12"
         },
         {
@@ -545,10 +526,34 @@
           "startsAt": "2026-12-26T13:00+02:00",
           "city": "Тель-Авив-Яффо",
           "language": "ru",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/215965",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87928",
+          "originalTitle": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
+          "id": "kassa-detail-399d52adba5e23456768",
+          "recommendedAge": "3-12"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "13:00",
+          "startsAt": "2026-12-26T13:00+02:00",
+          "city": "Тель-Авив-Яффо",
+          "language": "ru",
           "ticketUrl": "https://ru.kupatbravo.co.il/announce/buy/215965",
           "sourceUrl": "https://ru.kupatbravo.co.il/announce/87928",
           "originalTitle": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
           "id": "kassa-detail-1a46e21f52d5edc3484f",
+          "recommendedAge": "3-12"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "18:00",
+          "startsAt": "2026-12-30T18:00+02:00",
+          "city": "Раанана",
+          "language": "ru",
+          "ticketUrl": "https://israelshowru.kassa.co.il/announce/buy/214903",
+          "sourceUrl": "https://israelshowru.kassa.co.il/announce/87928",
+          "originalTitle": "Новогодний спектакль Подарок Деда Мороза — Театр Дом чёрной совы",
+          "id": "kassa-detail-aeeb642511b41571a134",
           "recommendedAge": "3-12"
         },
         {
@@ -689,26 +694,6 @@
       ]
     },
     {
-      "name": "אבא של עמליה נוסע לאוסטרלי...",
-      "kind": "show",
-      "location": [
-        "2026-12-19 in Tel Aviv"
-      ],
-      "performances": [
-        {
-          "date": "2026-12-19",
-          "time": "10:30",
-          "startsAt": "2026-12-19T08:30:00Z",
-          "city": "Tel Aviv",
-          "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1671/%D7%90%D7%91%D7%90_%D7%A9%D7%9C_%D7%A2%D7%9E%D7%9C%D7%99%D7%94_%D7%A0%D7%95%D7%A1%D7%A2_%D7%9C%D7%90%D7%95%D7%A1%D7%98%D7%A8%D7%9C%D7%99%D7%94",
-          "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "אבא של עמליה נוסע לאוסטרלי...",
-          "id": "orna-porat-a2704bb8e82e4475cc56"
-        }
-      ]
-    },
-    {
       "name": "בת דודה של",
       "kind": "show",
       "location": [
@@ -729,42 +714,22 @@
       ]
     },
     {
-      "name": "הארגז של ביאליק",
+      "name": "דוקטור דוליטל",
       "kind": "show",
       "location": [
-        "2026-12-19 in Tel Aviv"
+        "2027-01-02 in Tel Aviv"
       ],
       "performances": [
         {
-          "date": "2026-12-19",
-          "time": "10:30",
-          "startsAt": "2026-12-19T08:30:00Z",
-          "city": "Tel Aviv",
-          "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1225/%D7%94%D7%90%D7%A8%D7%92%D7%96_%D7%A9%D7%9C_%D7%91%D7%99%D7%90%D7%9C%D7%99%D7%A7",
-          "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "הארגז של ביאליק",
-          "id": "orna-porat-20bb28fdb7358a69e4ca"
-        }
-      ]
-    },
-    {
-      "name": "זהבה ושלושת הדובים",
-      "kind": "show",
-      "location": [
-        "2026-12-19 in Tel Aviv"
-      ],
-      "performances": [
-        {
-          "date": "2026-12-19",
+          "date": "2027-01-02",
           "time": "10:00",
-          "startsAt": "2026-12-19T08:00:00Z",
+          "startsAt": "2027-01-02T08:00:00Z",
           "city": "Tel Aviv",
           "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/781/%D7%96%D7%94%D7%91%D7%94_%D7%95%D7%A9%D7%9C%D7%95%D7%A9%D7%AA_%D7%94%D7%93%D7%95%D7%91%D7%99%D7%9D",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1812/%D7%93%D7%95%D7%A7%D7%98%D7%95%D7%A8_%D7%93%D7%95%D7%9C%D7%99%D7%98%D7%9C",
           "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "זהבה ושלושת הדובים",
-          "id": "orna-porat-0cf8beb1565d36413a7e"
+          "originalTitle": "דוקטור דוליטל",
+          "id": "orna-porat-eaacd08d2acdb23ce92b"
         }
       ]
     },
@@ -789,42 +754,42 @@
       ]
     },
     {
-      "name": "כראמל 2 ותעלומת הילד ויש",
+      "name": "מחסן השטוזים של דתיה",
       "kind": "show",
       "location": [
-        "2026-12-19 in Tel Aviv"
+        "2027-01-02 in Tel Aviv"
       ],
       "performances": [
         {
-          "date": "2026-12-19",
-          "time": "10:30",
-          "startsAt": "2026-12-19T08:30:00Z",
+          "date": "2027-01-02",
+          "time": "10:00",
+          "startsAt": "2027-01-02T08:00:00Z",
           "city": "Tel Aviv",
           "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1625/%D7%9B%D7%A8%D7%90%D7%9E%D7%9C_2_%D7%95%D7%AA%D7%A2%D7%9C%D7%95%D7%9E%D7%AA_%D7%94%D7%99%D7%9C%D7%93_%D7%95%D7%99%D7%A9",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/427/%D7%9E%D7%97%D7%A1%D7%9F_%D7%94%D7%A9%D7%98%D7%95%D7%96%D7%99%D7%9D_%D7%A9%D7%9C_%D7%93%D7%AA%D7%99%D7%94",
           "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "כראמל 2 ותעלומת הילד ויש",
-          "id": "orna-porat-ec48add5efd1dd528466"
+          "originalTitle": "מחסן השטוזים של דתיה",
+          "id": "orna-porat-97297eaea0eef9e8d070"
         }
       ]
     },
     {
-      "name": "נוצה ברוח",
+      "name": "פטר והזאב",
       "kind": "show",
       "location": [
-        "2026-12-19 in Tel Aviv"
+        "2027-01-02 in Tel Aviv"
       ],
       "performances": [
         {
-          "date": "2026-12-19",
-          "time": "11:00",
-          "startsAt": "2026-12-19T09:00:00Z",
+          "date": "2027-01-02",
+          "time": "10:00",
+          "startsAt": "2027-01-02T08:00:00Z",
           "city": "Tel Aviv",
           "language": "und",
-          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1503/%D7%A0%D7%95%D7%A6%D7%94_%D7%91%D7%A8%D7%95%D7%97",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1545/%D7%A4%D7%98%D7%A8_%D7%95%D7%94%D7%96%D7%90%D7%91",
           "sourceUrl": "https://www.porat-theater.co.il/",
-          "originalTitle": "נוצה ברוח",
-          "id": "orna-porat-4d51d44abea3f38a0b29"
+          "originalTitle": "פטר והזאב",
+          "id": "orna-porat-9d8200a38293451237ff"
         }
       ]
     },
@@ -845,6 +810,46 @@
           "sourceUrl": "https://www.ticketsme.co.il/he/live-festi-13-feb-2027/eid/85",
           "originalTitle": "פסטי LIVE קידס: צלילי הקסם",
           "id": "tickets-me-918e5421c84739ea45fe"
+        }
+      ]
+    },
+    {
+      "name": "קוביות של שוקולד",
+      "kind": "show",
+      "location": [
+        "2027-01-02 in Tel Aviv"
+      ],
+      "performances": [
+        {
+          "date": "2027-01-02",
+          "time": "11:00",
+          "startsAt": "2027-01-02T09:00:00Z",
+          "city": "Tel Aviv",
+          "language": "und",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1648/%D7%A7%D7%95%D7%91%D7%99%D7%95%D7%AA_%D7%A9%D7%9C_%D7%A9%D7%95%D7%A7%D7%95%D7%9C%D7%93",
+          "sourceUrl": "https://www.porat-theater.co.il/",
+          "originalTitle": "קוביות של שוקולד",
+          "id": "orna-porat-211123b118d59fca1950"
+        }
+      ]
+    },
+    {
+      "name": "תיאטרון פצפון",
+      "kind": "show",
+      "location": [
+        "2027-01-02 in Tel Aviv"
+      ],
+      "performances": [
+        {
+          "date": "2027-01-02",
+          "time": "10:00",
+          "startsAt": "2027-01-02T08:00:00Z",
+          "city": "Tel Aviv",
+          "language": "und",
+          "ticketUrl": "https://www.porat-theater.co.il/%D7%9C%D7%95%D7%97_%D7%94%D7%A6%D7%92%D7%95%D7%AA/1404/%D7%AA%D7%99%D7%90%D7%98%D7%A8%D7%95%D7%9F_%D7%A4%D7%A6%D7%A4%D7%95%D7%9F",
+          "sourceUrl": "https://www.porat-theater.co.il/",
+          "originalTitle": "תיאטרון פצפון",
+          "id": "orna-porat-c28a30928c7c4f5fcc44"
         }
       ]
     }
@@ -888,15 +893,23 @@
       },
       {
         "url": "https://israelshow.co.il/ru/forkids.asp",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "parsed",
+        "parserId": "israelshow-children",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 8,
+        "warnings": [
+          "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities.",
+          "Deferred 2 untimed Kassa listings to their detail schedules before applying the 19:00 cutoff."
+        ]
       },
       {
         "url": "https://www.blackowlhouse.com/main",
         "status": "parsed",
         "parserId": "black-owl-house",
         "fromCache": false,
-        "eventCount": 14,
+        "eventCount": 12,
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
@@ -966,8 +979,15 @@
       },
       {
         "url": "https://haifa-seasons.com/detskie-predstavleniya.html",
-        "status": "failed",
-        "error": "No parser recognizes this HTML layout"
+        "status": "parsed",
+        "parserId": "haifa-seasons",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 3,
+        "warnings": [
+          "Children's listing lacks full occurrence dates/cities; yearless dates and sidebar recommendations are not events."
+        ]
       },
       {
         "url": "https://afishka.co.il/",
@@ -976,15 +996,22 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 44,
+        "linkCount": 45,
         "warnings": [
           "Homepage cards can represent tours; detail pages are needed to pair dates with cities."
         ]
       },
       {
         "url": "https://bilety.co.il/he-il",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "parsed",
+        "parserId": "bilety",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 42,
+        "warnings": [
+          "Listing cards omit cities and can show date ranges; same-site legacy HTTP detail links are upgraded to HTTPS."
+        ]
       },
       {
         "url": "https://anshlag.co.il/",
@@ -993,7 +1020,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 146,
+        "linkCount": 155,
         "warnings": [
           "Tour cards require production details to associate occurrences with cities."
         ]
@@ -1017,7 +1044,7 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 6,
+        "linkCount": 4,
         "warnings": [
           "Schedule rows name venues, not cities. Russian subtitles do not establish Russian dialogue; repertoire details are returned, not checkout links."
         ]
@@ -1099,8 +1126,15 @@
       },
       {
         "url": "https://ru.israelshow.co.il/theater-zero.asp",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "parsed",
+        "parserId": "zero",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 2,
+        "warnings": [
+          "No complete Russian or unknown-language occurrences extracted; returned available detail links."
+        ]
       },
       {
         "url": "https://anshlag.co.il/performer/theater-maagal/",
@@ -1147,6 +1181,57 @@
         "linkCount": 8
       },
       {
+        "url": "https://israelshowru.kassa.co.il/announce/87607",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 2,
+        "excludedLanguageCount": 0,
+        "linkCount": 0
+      },
+      {
+        "url": "https://israelshowru.kassa.co.il/announce/87928",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 5,
+        "excludedLanguageCount": 0,
+        "linkCount": 0
+      },
+      {
+        "url": "https://israelshowru.kassa.co.il/announce/88069",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 0,
+        "warnings": [
+          "No complete eligible Kassa performances found; listing dates are not used as a fallback."
+        ]
+      },
+      {
+        "url": "https://israelshowru.kassa.co.il/announce/88068",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 1,
+        "excludedLanguageCount": 0,
+        "linkCount": 0
+      },
+      {
+        "url": "https://israelshowru.kassa.co.il/announce/88128",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 0,
+        "excludedLanguageCount": 0,
+        "linkCount": 0,
+        "warnings": [
+          "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+        ]
+      },
+      {
         "url": "https://ru.kupatbravo.co.il/list/section:41/?p=2",
         "status": "parsed",
         "parserId": "bravo",
@@ -1165,9 +1250,9 @@
         "fromCache": false,
         "eventCount": 0,
         "excludedLanguageCount": 0,
-        "linkCount": 4,
+        "linkCount": 3,
         "warnings": [
-          "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+          "No complete Russian or unknown-language occurrences extracted; returned available detail links."
         ]
       },
       {
@@ -1175,11 +1260,23 @@
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
-        "eventCount": 4,
+        "eventCount": 1,
         "excludedLanguageCount": 0,
         "linkCount": 0,
         "warnings": [
           "Excluded 1 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
+        ]
+      },
+      {
+        "url": "https://ru.kupatbravo.co.il/announce/baba-yaga-zero",
+        "status": "parsed",
+        "parserId": "kassa-detail",
+        "fromCache": false,
+        "eventCount": 7,
+        "excludedLanguageCount": 0,
+        "linkCount": 0,
+        "warnings": [
+          "Excluded 4 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
         ]
       },
       {
@@ -1192,23 +1289,11 @@
         "linkCount": 0
       },
       {
-        "url": "https://ru.kupatbravo.co.il/announce/86706",
-        "status": "parsed",
-        "parserId": "kassa-detail",
-        "fromCache": false,
-        "eventCount": 7,
-        "excludedLanguageCount": 0,
-        "linkCount": 0,
-        "warnings": [
-          "Excluded 4 events outside the Ashdod-to-Netanya city list or with unrecognized cities."
-        ]
-      },
-      {
         "url": "https://ru.kupatbravo.co.il/announce/87928",
         "status": "parsed",
         "parserId": "kassa-detail",
         "fromCache": false,
-        "eventCount": 6,
+        "eventCount": 5,
         "excludedLanguageCount": 0,
         "linkCount": 0
       },
@@ -1376,41 +1461,14 @@
         "warnings": [
           "No complete eligible Kassa performances found; listing dates are not used as a fallback."
         ]
-      },
-      {
-        "url": "https://ru.kupatbravo.co.il/announce/harpatka-lashana-hachadasha",
-        "status": "parsed",
-        "parserId": "kassa-detail",
-        "fromCache": false,
-        "eventCount": 0,
-        "excludedLanguageCount": 0,
-        "linkCount": 0,
-        "warnings": [
-          "No complete eligible Kassa performances found; listing dates are not used as a fallback."
-        ]
       }
     ],
-    "unsupportedPageCount": 267,
+    "unsupportedPageCount": 320,
     "failedPages": [
       {
         "url": "https://kinorai.co.il/films/",
         "status": "failed",
         "error": "HTTP 403; no retry or additional redirect attempted"
-      },
-      {
-        "url": "https://israelshow.co.il/ru/forkids.asp",
-        "status": "failed",
-        "error": "fetch failed"
-      },
-      {
-        "url": "https://haifa-seasons.com/detskie-predstavleniya.html",
-        "status": "failed",
-        "error": "No parser recognizes this HTML layout"
-      },
-      {
-        "url": "https://bilety.co.il/he-il",
-        "status": "failed",
-        "error": "fetch failed"
       },
       {
         "url": "https://afishamira.com/city/israel/",
@@ -1428,9 +1486,24 @@
         "error": "fetch failed"
       },
       {
-        "url": "https://ru.israelshow.co.il/theater-zero.asp",
+        "url": "https://israelshowru.kassa.co.il/announce/78234",
         "status": "failed",
-        "error": "fetch failed"
+        "error": "HTTP 301; no retry or additional redirect attempted"
+      },
+      {
+        "url": "https://israelshowru.kassa.co.il/announce/86706",
+        "status": "failed",
+        "error": "HTTP 301; no retry or additional redirect attempted"
+      },
+      {
+        "url": "https://israelshowru.kassa.co.il/announce/87890",
+        "status": "failed",
+        "error": "HTTP 301; no retry or additional redirect attempted"
+      },
+      {
+        "url": "https://israelshowru.kassa.co.il/announce/87274",
+        "status": "failed",
+        "error": "HTTP 301; no retry or additional redirect attempted"
       }
     ],
     "pendingUrls": [],
